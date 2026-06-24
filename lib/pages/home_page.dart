@@ -1,6 +1,7 @@
+import 'package:lome/utils/app_fonts.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:lome/utils/app_fonts.dart';
+
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
